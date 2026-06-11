@@ -1,0 +1,14 @@
+# PLACEHOLDER seed content — rewrite me!
+id: quest.medusa-mirror
+title: "The Mirror Trick"
+offered_by: oracle
+summary: "Like Perseus, explore a room looking ONLY in a mirror — then report how strange it was."
+prompt_for_oracle: >
+  Perseus using his polished shield as a mirror to face Medusa safely.
+  Quest: take a small mirror and try walking carefully around a room
+  looking only at the reflection, like Perseus. With a grown-up nearby!
+  Then record a report: what was easy, what was nearly impossible?
+completion: recording
+unlocks: creature.medusa
+real_world: true
+placeholder: true

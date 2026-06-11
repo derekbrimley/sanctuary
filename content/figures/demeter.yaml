@@ -1,0 +1,17 @@
+# PLACEHOLDER seed content — rewrite me!
+id: figure.demeter
+name: Demeter
+pronunciation: "dih-MEE-ter"
+zone: olympus
+audio: demeter.mp3
+summary: "Goddess of the harvest and growing things; Persephone's mother."
+story: >
+  Demeter is the goddess of everything that grows — wheat and apples,
+  flowers and tall green grass. When she is happy, the fields turn gold
+  and the orchards hang heavy with fruit. Demeter loves her daughter
+  Persephone more than anything in the world. When Persephone is away,
+  Demeter misses her so much that the leaves fall and the world turns
+  cold and quiet — and that is winter. When Persephone comes home,
+  Demeter's joy makes everything bloom again — and that is spring.
+related: [figure.persephone, quest.pomegranate]
+placeholder: true

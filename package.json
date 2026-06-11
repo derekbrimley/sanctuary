@@ -1,0 +1,38 @@
+{
+  "name": "the-sanctuary",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A small explorable Greek mythology world for a young scholar — Oracle, Bestiary, and a family Treasury.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "validate-content": "tsx scripts/validate-content.ts",
+    "generate-audio": "tsx scripts/generate-audio.ts",
+    "generate-icons": "node scripts/generate-icons.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.104.1",
+    "@react-three/drei": "^9.114.0",
+    "@react-three/fiber": "^8.17.10",
+    "@supabase/supabase-js": "^2.45.0",
+    "jszip": "^3.10.1",
+    "next": "^14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.169.0",
+    "yaml": "^2.5.0",
+    "zod": "^3.23.8",
+    "zustand": "^4.5.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.16.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@types/three": "^0.169.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

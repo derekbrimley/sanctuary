@@ -1,0 +1,21 @@
+# PLACEHOLDER seed content — rewrite me!
+id: creature.cerberus
+name: Cerberus
+pronunciation: "SER-ber-us"
+zone: underworld
+art: cerberus.svg
+audio: cerberus.mp3
+summary: "The three-headed dog who guards the gates of the Underworld."
+story: >
+  At the gates of the Underworld sits Cerberus, the great guard dog
+  with three heads. One head watches the left, one watches the right,
+  and one watches straight ahead — so nothing ever sneaks past. He
+  looks fierce, but he is really just very good at his job. Travelers
+  who knew the secret brought him honey cakes, one for each head, and
+  scratched all three sets of ears at once (you need a friend to help).
+  Hades loves him like you might love your own dog. Three heads means
+  three times the barking — but also three times the tail wags.
+discover_hint: "A guard with three heads keeps the gates below. Could you draw all three?"
+unlock_methods: [retelling, drawing, quest]
+related: [figure.hades, quest.cerberus-portrait]
+placeholder: true

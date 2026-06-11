@@ -1,0 +1,17 @@
+# PLACEHOLDER seed content — rewrite me!
+id: figure.artemis
+name: Artemis
+pronunciation: "AR-tuh-miss"
+zone: olympus
+audio: artemis.mp3
+summary: "Goddess of the moon, the wild forest, and animals; Apollo's twin."
+story: >
+  When the moon rises, Artemis runs through the silver forests with her
+  silver bow. She is the goddess of wild places and wild creatures — of
+  deer and bears and every animal that rustles in the night. She asked
+  Zeus for the mountains as her playground, and he said yes. Artemis is
+  the twin sister of Apollo: he carries the sun, she carries the moon.
+  On a bright full-moon night, the forest animals say Artemis is out
+  running, faster than any of them.
+related: [figure.apollo, quest.constellation]
+placeholder: true

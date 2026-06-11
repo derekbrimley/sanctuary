@@ -1,0 +1,22 @@
+# PLACEHOLDER seed content — rewrite me!
+id: creature.hydra
+name: The Hydra
+pronunciation: "HY-druh"
+zone: sanctuary
+art: hydra.svg
+audio: hydra.mp3
+summary: "A swamp serpent with many heads — cut one off and two grow back."
+story: >
+  In a misty swamp lived the Hydra, a serpent with many, many heads.
+  Here is the tricky part: if anyone snipped off one head, two more
+  popped up in its place! The hero Heracles came to face it, and at
+  first he was losing badly — more heads, and more, and MORE. Then his
+  nephew had a clever idea: after each head came off, they sealed the
+  spot with a glowing torch so nothing could grow back. Working together,
+  one head at a time, they did what no one could do alone. The Hydra
+  teaches us: some problems get bigger if you rush — but clever
+  teamwork wins.
+discover_hint: "Ask the Oracle about the monster with many heads..."
+unlock_methods: [retelling, drawing, quest]
+related: [quest.hydra-retelling]
+placeholder: true

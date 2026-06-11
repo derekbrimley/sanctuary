@@ -1,0 +1,19 @@
+# PLACEHOLDER seed content — rewrite me!
+id: figure.persephone
+name: Persephone
+pronunciation: "per-SEF-uh-nee"
+zone: underworld
+audio: persephone.mp3
+summary: "Goddess of spring who spends part of each year in the Underworld."
+story: >
+  Persephone is the goddess of spring, and her story explains the
+  seasons. One day, while picking flowers, she was taken down to the
+  Underworld to be its queen. Her mother, Demeter, searched everywhere,
+  and the whole world turned cold with her sadness. Before Persephone
+  could go home, she ate six little pomegranate seeds — and whoever eats
+  the food of the Underworld must return there. So a deal was made: six
+  months above with her mother, when flowers bloom, and six months below
+  as queen, when the world rests under winter's blanket. Every spring is
+  Persephone coming home.
+related: [figure.demeter, figure.hades, quest.pomegranate]
+placeholder: true

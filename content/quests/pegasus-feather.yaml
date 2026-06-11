@@ -1,0 +1,14 @@
+# PLACEHOLDER seed content — rewrite me!
+id: quest.pegasus-feather
+title: "A Feather from the Sky"
+offered_by: oracle
+summary: "Find a real feather outside — Pegasus loses one now and then — and bring back a photo."
+prompt_for_oracle: >
+  Pegasus the winged horse. Quest: go outside with a grown-up and hunt
+  for a fallen feather — the Oracle insists that some feathers found on
+  the ground were dropped by Pegasus flying overhead. Photograph the
+  feather where it was found.
+completion: photo
+unlocks: creature.pegasus
+real_world: true
+placeholder: true

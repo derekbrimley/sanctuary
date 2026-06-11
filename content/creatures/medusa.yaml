@@ -1,0 +1,21 @@
+# PLACEHOLDER seed content — rewrite me!
+id: creature.medusa
+name: Medusa
+pronunciation: "muh-DOO-suh"
+zone: sanctuary
+art: medusa.svg
+audio: medusa.mp3
+summary: "A gorgon with snakes for hair; meeting her gaze turned you to stone."
+story: >
+  Medusa was a gorgon — instead of hair, living snakes curled and
+  hissed around her head. Anyone who looked straight into her eyes
+  turned to stone, so her island was full of very surprised-looking
+  statues. The hero Perseus found a way to visit safely: he polished
+  his bronze shield until it shone like a mirror, and looked only at
+  her reflection, never at Medusa herself. Walking backward, watching
+  the mirror, he solved a problem nobody could face head-on. Sometimes
+  the cleverest way to look at something hard is from a different angle.
+discover_hint: "Some things are safest seen in a mirror. The Oracle knows who taught us that..."
+unlock_methods: [retelling, drawing, quest]
+related: [quest.medusa-mirror]
+placeholder: true

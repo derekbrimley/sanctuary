@@ -1,0 +1,16 @@
+# PLACEHOLDER seed content — rewrite me!
+id: figure.poseidon
+name: Poseidon
+pronunciation: "puh-SY-dun"
+zone: olympus
+audio: poseidon.mp3
+summary: "God of the sea, earthquakes, and horses; carries the trident."
+story: >
+  Deep beneath the waves, in a palace made of coral and pearl, lives
+  Poseidon, god of the sea. He carries a trident — a great fork with three
+  points — and when he taps it on the ocean floor, the waves dance.
+  Poseidon made the very first horse, which is why horses run like waves
+  rolling onto a beach. Sailors always wave hello to the sea before a
+  voyage, just in case Poseidon is watching. He usually is.
+related: [figure.zeus, quest.trident]
+placeholder: true

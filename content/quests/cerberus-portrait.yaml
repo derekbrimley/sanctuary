@@ -1,0 +1,14 @@
+# PLACEHOLDER seed content — rewrite me!
+id: quest.cerberus-portrait
+title: "Portrait of a Good Dog"
+offered_by: oracle
+summary: "Draw Cerberus with all three heads happy — he so rarely gets a nice portrait."
+prompt_for_oracle: >
+  Cerberus, the three-headed guard dog of the Underworld. Quest: draw
+  Cerberus on paper with all three heads looking HAPPY (he always gets
+  drawn scary, and Hades thinks it hurts his feelings). Maybe add three
+  honey cakes. Photograph the drawing to add it to the Treasury.
+completion: photo
+unlocks: creature.cerberus
+real_world: true
+placeholder: true

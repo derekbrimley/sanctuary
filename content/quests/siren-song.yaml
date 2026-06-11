@@ -1,0 +1,14 @@
+# PLACEHOLDER seed content — rewrite me!
+id: quest.siren-song
+title: "The Siren's Song"
+offered_by: oracle
+summary: "Nobody knows what the Sirens' song sounded like — invent it and sing it into the sacred flame."
+prompt_for_oracle: >
+  The Sirens, whose song no one could resist and only Odysseus ever
+  heard. Quest (in-app): invent what the Sirens' song might have
+  sounded like and sing or hum it into the sacred flame. Any tune
+  counts — the Oracle has waited centuries to hear it.
+completion: recording
+unlocks: creature.sirens
+real_world: false
+placeholder: true

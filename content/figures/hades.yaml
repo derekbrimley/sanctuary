@@ -1,0 +1,17 @@
+# PLACEHOLDER seed content — rewrite me!
+id: figure.hades
+name: Hades
+pronunciation: "HAY-deez"
+zone: underworld
+audio: hades.mp3
+summary: "Quiet king of the Underworld, keeper of hidden treasures."
+story: >
+  Far below the ground, deeper than the deepest cave, lies the kingdom
+  of Hades. He is the quiet king of the Underworld — not a scary place,
+  but a still and shadowy one, like a library at closing time. Hades
+  keeps all the treasures hidden in the earth: the gold, the silver,
+  and the glittering gems. He has a helmet that makes him invisible,
+  and a three-headed dog named Cerberus who guards his gates and loves
+  honey cakes. Hades doesn't visit Olympus much. He likes the quiet.
+related: [figure.persephone, creature.cerberus]
+placeholder: true

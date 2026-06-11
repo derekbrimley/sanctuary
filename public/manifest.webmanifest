@@ -1,0 +1,14 @@
+{
+  "name": "The Sanctuary",
+  "short_name": "Sanctuary",
+  "description": "A small world of Greek myths, an Oracle, and a family Treasury.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#14101c",
+  "theme_color": "#14101c",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

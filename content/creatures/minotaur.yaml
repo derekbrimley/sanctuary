@@ -1,0 +1,21 @@
+# PLACEHOLDER seed content — rewrite me!
+id: creature.minotaur
+name: The Minotaur
+pronunciation: "MIN-uh-tor"
+zone: sanctuary
+art: minotaur.svg
+audio: minotaur.mp3
+summary: "A bull-headed creature who lived at the heart of the Labyrinth."
+story: >
+  On the island of Crete there was a maze so twisty that no one who
+  walked in could ever find their way out. It was called the Labyrinth,
+  and in its very middle lived the Minotaur — a huge creature with the
+  body of a man and the head of a bull. A hero named Theseus went in to
+  face him, and a clever princess named Ariadne gave Theseus a ball of
+  thread. He unrolled it behind him as he walked, and after his
+  adventure, he simply followed the thread all the way back out. The
+  bravest tool in the whole story wasn't a sword — it was a piece of string.
+discover_hint: "Something waits in the middle of a maze. Build one, and the Oracle will say more..."
+unlock_methods: [retelling, drawing, quest]
+related: [quest.labyrinth]
+placeholder: true

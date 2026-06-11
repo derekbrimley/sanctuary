@@ -1,0 +1,17 @@
+# PLACEHOLDER seed content — rewrite me!
+id: figure.zeus
+name: Zeus
+pronunciation: "ZOOSS"
+zone: olympus
+audio: zeus.mp3
+summary: "King of the gods, keeper of thunder and sky."
+story: >
+  High above the clouds, on the very top of Mount Olympus, lives Zeus,
+  the king of the gods. When storms roll across the sky, that is Zeus
+  rolling his thunder like a great drum. He carries lightning bolts the
+  way you might carry crayons — always ready. Zeus watches over the whole
+  wide world, and though he is mighty, he loves it best when mortals are
+  brave and kind. Listen on a stormy night: that low rumble might just be
+  Zeus, laughing at a very good joke.
+related: [figure.hera, figure.poseidon, figure.hades]
+placeholder: true

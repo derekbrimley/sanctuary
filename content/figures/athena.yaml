@@ -1,0 +1,17 @@
+# PLACEHOLDER seed content — rewrite me!
+id: figure.athena
+name: Athena
+pronunciation: "uh-THEE-nuh"
+zone: olympus
+audio: athena.mp3
+summary: "Goddess of wisdom and clever ideas; her gift was the olive tree."
+story: >
+  Athena is the goddess of wisdom — of good ideas, clever plans, and
+  thinking before you leap. She was born in the most surprising way:
+  she sprang right out of Zeus's head, already wearing her helmet! Her
+  special bird is the owl, who sees what others miss. Long ago, Athena
+  gave a city the gift of the very first olive tree, and the city loved
+  it so much they named themselves after her: Athens. When you solve a
+  tricky puzzle, Athena's owl might be perched somewhere nearby, nodding.
+related: [figure.zeus, quest.olive-tree]
+placeholder: true

@@ -1,0 +1,14 @@
+# PLACEHOLDER seed content — rewrite me!
+id: quest.constellation
+title: "Your Own Constellation"
+offered_by: oracle
+summary: "Draw a brand-new constellation, give it a name, and tell the myth of how it got into the sky."
+prompt_for_oracle: >
+  Heroes and creatures placed in the stars (like Pegasus). Quest: draw
+  your own constellation — dots for stars, lines between them — name it,
+  and record yourself telling the myth of how it earned its place in
+  the night sky.
+completion: photo_or_recording
+unlocks: creature.pegasus
+real_world: true
+placeholder: true

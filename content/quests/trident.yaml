@@ -1,0 +1,14 @@
+# PLACEHOLDER seed content — rewrite me!
+id: quest.trident
+title: "The Paper Trident"
+offered_by: oracle
+summary: "Make a trident from paper or cardboard and declare yourself ruler of a sea (bathtub seas count)."
+prompt_for_oracle: >
+  Poseidon's trident. Quest: make a trident from paper, cardboard, or
+  foil, then stand over a 'sea' (a bathtub, a puddle, a blue blanket)
+  and declare what kind of ruler of it you would be. Photo of the
+  trident completes the quest.
+completion: photo
+unlocks: figure.poseidon
+real_world: true
+placeholder: true

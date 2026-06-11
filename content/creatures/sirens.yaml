@@ -1,0 +1,21 @@
+# PLACEHOLDER seed content — rewrite me!
+id: creature.sirens
+name: The Sirens
+pronunciation: "SY-renz"
+zone: sanctuary
+art: sirens.svg
+audio: sirens.mp3
+summary: "Singers on the rocks whose songs no sailor could resist."
+story: >
+  On rocky islands out at sea lived the Sirens, whose songs were the
+  most beautiful sounds in the world. Their melodies floated over the
+  waves, and sailors who heard them forgot everything else and steered
+  toward the rocks. The clever sailor Odysseus wanted to hear the song
+  AND stay safe, so he had his crew plug their ears with beeswax while
+  he was tied snugly to the mast. The ship sailed safely past, and
+  Odysseus became the only sailor who ever heard the Sirens' song and
+  lived to describe it. What do you think it sounded like?
+discover_hint: "A song too lovely to ignore drifts over the water. Sing your own, and the Oracle may listen..."
+unlock_methods: [retelling, drawing, quest]
+related: [quest.siren-song]
+placeholder: true

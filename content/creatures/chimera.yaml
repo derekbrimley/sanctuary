@@ -1,0 +1,21 @@
+# PLACEHOLDER seed content — rewrite me!
+id: creature.chimera
+name: The Chimera
+pronunciation: "ky-MEER-uh"
+zone: sanctuary
+art: chimera.svg
+audio: chimera.mp3
+summary: "A creature stitched from three animals: lion, goat, and serpent."
+story: >
+  The Chimera was three animals in one: the head of a lion in front, a
+  goat's head rising from her back, and a serpent for a tail — and she
+  breathed flickering fire. The hero Bellerophon was asked to face her,
+  but she was far too fierce to approach on foot. So he tamed the flying
+  horse Pegasus, soared high above the flames where she couldn't reach,
+  and won the day from the sky. Today, when people imagine a mixed-up,
+  impossible creature, they still call it a chimera. Try inventing your
+  own: pick three animals and stitch them together in a drawing.
+discover_hint: "Lion, goat, and snake — all in one beast. What three animals would YOU mix?"
+unlock_methods: [retelling, drawing]
+related: [creature.pegasus]
+placeholder: true

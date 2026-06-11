@@ -1,0 +1,14 @@
+# PLACEHOLDER seed content — rewrite me!
+id: quest.olive-tree
+title: "Athena's Gift"
+offered_by: oracle
+summary: "Find an olive (in the kitchen or a shop) or a special leaf outside, and learn why Athena's gift won a whole city."
+prompt_for_oracle: >
+  Athena's gift of the olive tree to Athens, which beat Poseidon's
+  gift of a salty spring. Quest: with a grown-up, find a real olive
+  (kitchen, shop) or a special leaf outside; taste the olive if brave.
+  Photo or a recording of what it tasted like completes the quest.
+completion: photo_or_recording
+unlocks: figure.athena
+real_world: true
+placeholder: true

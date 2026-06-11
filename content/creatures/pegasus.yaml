@@ -1,0 +1,21 @@
+# PLACEHOLDER seed content — rewrite me!
+id: creature.pegasus
+name: Pegasus
+pronunciation: "PEG-uh-suss"
+zone: olympus
+art: pegasus.svg
+audio: pegasus.mp3
+summary: "The winged white horse who flies among the clouds."
+story: >
+  Pegasus is a shining white horse with great feathered wings. He
+  gallops across the sky the way other horses gallop across fields,
+  leaving little wisps of cloud behind him like hoofprints. Wherever
+  his hoof strikes the earth, a spring of fresh water bubbles up.
+  Pegasus is wild and free, and he only lets the bravest and gentlest
+  riders climb onto his back. At the end of his long life, Zeus placed
+  him in the night sky as a constellation — so Pegasus is still up
+  there, flying forever.
+discover_hint: "A horse that leaves no hoofprints on the ground... where would you look for it?"
+unlock_methods: [retelling, drawing, quest]
+related: [quest.pegasus-feather, quest.constellation]
+placeholder: true

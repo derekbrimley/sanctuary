@@ -1,0 +1,16 @@
+# PLACEHOLDER seed content — rewrite me!
+id: figure.apollo
+name: Apollo
+pronunciation: "uh-POL-oh"
+zone: olympus
+audio: apollo.mp3
+summary: "God of the sun, music, and poetry; twin brother of Artemis."
+story: >
+  Every morning, Apollo drives a golden chariot across the sky, pulling
+  the sun behind him like a kite of fire. He is the god of music and
+  poetry, and his lyre — a little harp — makes melodies so beautiful that
+  rivers stop to listen. Apollo has a twin sister, Artemis, and the two
+  of them light the world between them: he by day, she by night. When
+  sunlight warms your face, that is Apollo saying good morning.
+related: [figure.artemis]
+placeholder: true

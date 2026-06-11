@@ -1,0 +1,13 @@
+# PLACEHOLDER seed content — rewrite me!
+id: quest.hydra-retelling
+title: "Tell the Tale of Many Heads"
+offered_by: oracle
+summary: "Listen to the Hydra's story, then retell it to the Oracle in your own words."
+prompt_for_oracle: >
+  The Hydra and Heracles. Quest (in-app): the child retells the Hydra
+  story to the Oracle in her own words — what happened when a head was
+  cut off, and how clever teamwork won. Any honest attempt counts.
+completion: retelling
+unlocks: creature.hydra
+real_world: false
+placeholder: true

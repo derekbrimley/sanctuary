@@ -1,0 +1,14 @@
+# PLACEHOLDER seed content — rewrite me!
+id: quest.labyrinth
+title: "Build the Labyrinth"
+offered_by: oracle
+summary: "Build a maze from blocks (or anything!) with a secret middle, and walk a toy through it with a string trail."
+prompt_for_oracle: >
+  The Labyrinth of Crete and Ariadne's thread. Quest: build a maze
+  from blocks, books, or pillows, put something secret in the middle,
+  and lead a toy through it trailing a piece of string the way Theseus
+  did. Take a photo of the finished maze.
+completion: photo
+unlocks: creature.minotaur
+real_world: true
+placeholder: true

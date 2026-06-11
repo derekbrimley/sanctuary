@@ -1,0 +1,14 @@
+# PLACEHOLDER seed content — rewrite me!
+id: quest.hermes-errand
+title: "The Messenger's Errand"
+offered_by: oracle
+summary: "Be Hermes: memorize a kind message and deliver it perfectly, by voice only, to someone in your family."
+prompt_for_oracle: >
+  Hermes the messenger god. Quest: compose a kind message for someone
+  in the family, memorize it (no writing it down — messengers carry
+  words in their heads), deliver it at top speed, then come back and
+  recite the message into the sacred flame.
+completion: recording
+unlocks: figure.hermes
+real_world: true
+placeholder: true

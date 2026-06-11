@@ -1,0 +1,17 @@
+# PLACEHOLDER seed content — rewrite me!
+id: figure.hermes
+name: Hermes
+pronunciation: "HER-meez"
+zone: olympus
+audio: hermes.mp3
+summary: "The messenger god with winged sandals, quick and full of mischief."
+story: >
+  Hermes is the fastest of all the gods. He wears sandals with little
+  wings on them, and a winged hat too, and he zips between Olympus and
+  the world below carrying messages for everyone. On the very day he was
+  born, baby Hermes climbed out of his cradle and invented the lyre from
+  a tortoise shell — then played a lullaby so sweet he was forgiven for
+  all his mischief. If a message ever arrives surprisingly fast, you can
+  guess whose winged sandals carried it.
+related: [figure.apollo, quest.hermes-errand]
+placeholder: true

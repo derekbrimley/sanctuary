@@ -1,0 +1,21 @@
+# PLACEHOLDER seed content — rewrite me!
+id: creature.cyclops
+name: The Cyclops
+pronunciation: "SY-klops"
+zone: sanctuary
+art: cyclops.svg
+audio: cyclops.mp3
+summary: "A giant with a single great eye; the first ones forged Zeus's thunderbolts."
+story: >
+  A Cyclops is a giant as tall as a hill, with one single, enormous eye
+  right in the middle of his forehead. The very first Cyclopes were
+  master builders and blacksmiths — they forged Zeus's thunderbolts in
+  their fiery workshops and built walls from stones so big that people
+  said only giants could have lifted them. Later, the sailor Odysseus
+  met a grumpy shepherd Cyclops in a cave and escaped by being far
+  cleverer than he was strong. One big eye sees a lot — but it can
+  still be outsmarted.
+discover_hint: "One eye, big as a dinner plate. The Oracle squints when asked about it..."
+unlock_methods: [retelling, drawing]
+related: [figure.zeus]
+placeholder: true

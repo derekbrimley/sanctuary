@@ -1,0 +1,16 @@
+# PLACEHOLDER seed content — rewrite me!
+id: figure.hera
+name: Hera
+pronunciation: "HAIR-uh"
+zone: olympus
+audio: hera.mp3
+summary: "Queen of the gods, goddess of family and the home."
+story: >
+  Hera is the queen of Mount Olympus, and she wears a crown that shines
+  like the morning star. She is the goddess of families — of mothers and
+  fathers and children and homes. Her favorite bird is the peacock, whose
+  tail is full of eyes, because Hera likes to keep watch over everyone she
+  loves. She is proud and strong, and when she walks into a room, even
+  Zeus sits up a little straighter.
+related: [figure.zeus]
+placeholder: true

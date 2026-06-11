@@ -1,0 +1,13 @@
+# PLACEHOLDER seed content — rewrite me!
+id: quest.pomegranate
+title: "The Six Seeds"
+offered_by: oracle
+summary: "Find a real pomegranate, open it with a grown-up, count the seeds in one chamber."
+prompt_for_oracle: >
+  Persephone's deal with Hades. Quest: find a real pomegranate
+  with a grown-up, open it, count the seeds in one chamber,
+  return and tell the Oracle what was found.
+completion: photo_or_recording
+unlocks: figure.persephone
+real_world: true
+placeholder: true
